@@ -1,4 +1,4 @@
 ## `srand()`
 ## `rand()`
 
-_to be added..._
+_both to be added..._
